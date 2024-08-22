@@ -6,7 +6,7 @@ The Indian Marriage Planning Web Application is a comprehensive platform designe
 
 **## Key Features**
 
-* ser Profiles: Create profiles for the bride, groom, and family members to personalize the planning experience.
+* Set Profiles: Create profiles for the bride, groom, and family members to personalize the planning experience.
 * Vendor Management: A directory of vendors for various services such as catering, photography, decor, etc., with reviews and ratings.
 * Budgeting Tool: An integrated budget management tool to track expenses and ensure financial planning is on track.
 * Event Management: Tools to plan, schedule, and manage multiple events, including pre-wedding ceremonies, the wedding day, and post-wedding functions.
